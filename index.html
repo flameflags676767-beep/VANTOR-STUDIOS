@@ -483,7 +483,7 @@ var TRAILER_IMG="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUE
   else{el=document.createElement("video");el.src=TRAILER;el.controls=true;el.playsInline=true;el.preload="metadata";el.poster=POSTER||TRAILER_IMG}
   tv.appendChild(el);document.getElementById("tve").hidden=true;
 })();
-var CATS=[["all","\uc804\uccb4","All"],["edu","\uc5d0\ub4c0\ucf00\uc774\uc158","Education"],["rpg","RPG","RPG"],["fps","FPS","FPS"],["drive","\ub4dc\ub77c\uc774\ube59","Driving"],["rhythm","\ub9ac\ub4ec","Rhythm"],["action","\uc561\uc158","Action"],["adv","\uc5b4\ub4dc\ubca4\ucc98","Adventure"]];
+var CATS=[["all","\uc804\uccb4","All"],["edu","\uc5d0\ub4c0\ucf00\uc774\uc158","Education"],["rpg","RPG","RPG"],["fps","FPS","FPS"],["drive","\ub4dc\ub77c\uc774\ube59","Driving"],["rhythm","\ub9ac\ub4ec","Rhythm"],["action","\uc561\uc158","Action"],["adv","\uc5b4\ub4dc\ubca4\ucc98","Adventure","daily","일상","Daily life"];
 var cat="all";
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 function renderCr(){
